@@ -5,6 +5,18 @@ import { getRepositorioFromNotion } from "@/lib/repositorio-notion";
 
 export const revalidate = 60;
 
+// Orden en que se muestran las categorías. Las que no estén aquí van al final.
+const ORDEN_TIPOS = [
+  "Tesis y memorias",
+  "Artículos",
+  "Informes de práctica de estudiantes",
+];
+
+function posicionTipo(tipo: string) {
+  const i = ORDEN_TIPOS.indexOf(tipo);
+  return i === -1 ? ORDEN_TIPOS.length : i;
+}
+
 export default async function RepositorioPage() {
   const items = await getRepositorioFromNotion();
 
@@ -34,7 +46,9 @@ export default async function RepositorioPage() {
           <p className="text-neutral-600">Aún no hay documentos publicados.</p>
         )}
 
-        {Object.entries(porTipo).map(([tipo, docs]) => (
+        {Object.entries(porTipo)
+          .sort(([a], [b]) => posicionTipo(a) - posicionTipo(b))
+          .map(([tipo, docs]) => (
           <section key={tipo} className="mb-16">
             <h2 className="text-2xl font-serif font-semibold text-neutral-900 mb-8">
               {tipo}
