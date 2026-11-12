@@ -9,8 +9,8 @@ const navigation = [
   { name: "Fondo Sindical", href: "/archivo" },
   { name: "Fondos Personales", href: "/fondos-personales" },
   { name: "Cronología", href: "/cronologia" },
+  { name: "Repositorio", href: "/repositorio" },
   { name: "Actualidad", href: "/actualidad" },
-  // { name: "Repositorio", href: "/repositorio" },
   { name: "Contacto", href: "/contacto" },
   // { name: "Fanzine", href: "/fanzine" }, 
 ];
