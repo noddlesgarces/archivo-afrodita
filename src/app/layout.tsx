@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Crimson_Text } from "next/font/google";
 import Image from "next/image";
+import Link from "next/link";
 import "./globals.css";
 
 const inter = Inter({
@@ -66,6 +67,12 @@ export default function RootLayout({
                 />
               </div>
               <div className="flex flex-col items-center md:items-end gap-1">
+                <Link
+                  href="/buenas-practicas"
+                  className="inline-flex items-center px-4 py-2 mb-3 text-sm font-medium text-neutral-900 border border-neutral-900 hover:bg-neutral-900 hover:text-neutral-50 transition-colors"
+                >
+                  Buenas prácticas del Archivo Afrodita
+                </Link>
                 <p className="text-sm text-neutral-500 text-center md:text-right">
                   Proyecto financiado por el Fondo Nacional de Desarrollo Cultural y las Artes (FONDART)
                 </p>

@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import Navigation from "@/components/navigation";
+import { BUENAS_PRACTICAS_PDF } from "@/lib/documentos";
 import { useState } from "react";
-import { Mail, MapPin, Users, ExternalLink, Send, CheckCircle, AlertCircle } from "lucide-react";
+import { Mail, MapPin, Users, ExternalLink, Send, CheckCircle, AlertCircle, FileText } from "lucide-react";
 
 const contactInfo = {
   email: "afroditavalparaiso@gmail.com",
@@ -163,6 +165,31 @@ export default function ContactoPage() {
                 >
                   <ExternalLink className="h-4 w-4" />
                   Facebook: {contactInfo.social.facebook.handle}
+                </a>
+              </div>
+            </div>
+
+            <div className="fade-in">
+              <h3 className="font-serif font-semibold text-neutral-900 mb-4">Buenas prácticas</h3>
+              <p className="text-sm text-neutral-600 leading-relaxed mb-4">
+                Criterios para un trabajo respetuoso y colaborativo con el Sindicato Afrodita, dirigidos a
+                investigadorxs, tesistas, estudiantes en práctica y otras personas interesadas.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href="/buenas-practicas"
+                  className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-neutral-50 bg-neutral-900 hover:bg-neutral-700 transition-colors"
+                >
+                  <FileText className="h-4 w-4" />
+                  Leer en el sitio
+                </Link>
+                <a
+                  href={BUENAS_PRACTICAS_PDF}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center px-4 py-2 text-sm font-medium text-neutral-900 border border-neutral-900 hover:bg-neutral-900 hover:text-neutral-50 transition-colors"
+                >
+                  Descargar PDF
                 </a>
               </div>
             </div>

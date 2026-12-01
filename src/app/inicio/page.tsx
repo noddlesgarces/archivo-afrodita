@@ -47,12 +47,18 @@ export default function HomePage() {
                 travesti-trans y al público en general.
               </p>
 
-              <div className="pt-6">
+              <div className="pt-6 flex flex-wrap gap-3">
                 <Link
                   href="/archivo"
                   className="inline-flex items-center px-6 py-3 text-sm font-medium text-neutral-50 bg-neutral-900 hover:bg-neutral-700 transition-colors"
                 >
                   Explorar el Archivo
+                </Link>
+                <Link
+                  href="/buenas-practicas"
+                  className="inline-flex items-center px-6 py-3 text-sm font-medium text-neutral-900 border border-neutral-900 hover:bg-neutral-900 hover:text-neutral-50 transition-colors"
+                >
+                  Buenas prácticas
                 </Link>
               </div>
             </div>
@@ -86,23 +92,6 @@ export default function HomePage() {
               </p>
             </Link>
 
-            {/* Cronología */}
-            <Link href="/cronologia" className="group">
-              <div className="aspect-[3/2] relative overflow-hidden bg-neutral-100 mb-4">
-                <Image
-                  src="https://cdn.archivoafrodita.cl/imagenes/5.webp"
-                  alt="Línea de tiempo"
-                  fill
-                  className="object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500"
-                />
-              </div>
-              <h3 className="text-xl font-serif font-medium text-neutral-900 mb-2 group-hover:text-neutral-600 transition-colors">
-                Cronología
-              </h3>
-              <p className="text-sm text-neutral-600 leading-relaxed">
-                Recorrido histórico del Sindicato Afrodita desde su fundación hasta la actualidad.
-              </p>
-            </Link>
 
             {/* Fondos Personales */}
             <Link href="/fondos-personales" className="group">
